@@ -4,6 +4,7 @@
     * [Skill Editor](https://github.com/petikk/pHelperPlugin/wiki/Skill-Editor)
       * [Definition Groups](https://github.com/petikk/pHelperPlugin/wiki/Definition-Groups)
       * [Definitions](https://github.com/petikk/pHelperPlugin/wiki/Definitions)
+      * [Cast Actions](https://github.com/petikk/pHelperPlugin/wiki/Cast-Actions)
     * [Hotkeys](https://github.com/petikk/pHelperPlugin/wiki/Hotkeys)
     * [Auto Actions](https://github.com/petikk/pHelperPlugin/wiki/Auto-Actions)
     * [Settings](https://github.com/petikk/pHelperPlugin/wiki/Settings)
